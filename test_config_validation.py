@@ -593,6 +593,8 @@ def main():
     """Main function to run tests and validate configs"""
     import argparse
     
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description='Validate AnchorKit configurations')
     parser.add_argument('--test', action='store_true', help='Run unit tests')
     parser.add_argument('--validate-all', action='store_true', help='Validate all config files')
